@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-10T03:05:02.056759Z",
+  "generated_at_utc": "2026-12-10T06:05:58.741769Z",
   "tool_version": "0.1.0",
-  "git_commit": "4c44007",
+  "git_commit": "46f84d5",
   "geometry_source": {
     "propagator": "skyfield (sgp4)",
     "earth_model": "WGS84",
