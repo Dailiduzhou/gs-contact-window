@@ -1,0 +1,27 @@
+simulation:
+  start_utc: "2023-04-06T00:00:00Z"
+  end_utc: "2023-04-07T00:00:00Z"
+  sample_step_s: 1.0
+
+orbit:
+  source_name: "ISS TLE archived by Spire Global (pypredict)"
+  file: "../data/samples/sample_leo.tle"
+  format: "tle"                      # 可选: "tle" | "omm_json"
+  norad_id: 25544
+
+stations:
+  - station_id: "BJ_GS"
+    name: "Beijing Ground Station"
+    lat_deg: 39.9615
+    lon_deg: 116.3581
+    alt_m: 50.0
+    min_elevation_deg: 10.0
+    link_profile: "x_band_amc_v1"
+
+  - station_id: "KS_GS"
+    name: "Kashi Ground Station"
+    lat_deg: 39.4677
+    lon_deg: 75.9897
+    alt_m: 1290.0
+    min_elevation_deg: 10.0
+    link_profile: "x_band_const_5mbps"

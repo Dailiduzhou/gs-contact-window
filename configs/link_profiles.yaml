@@ -1,0 +1,22 @@
+profiles:
+  x_band_const_5mbps:
+    model: "constant_rate"
+    description: "恒定 5 Mbps X 频段下行，含 15s 建链与 5s 断链开销，协议效率 90%"
+    effective_rate_bps: 5000000
+    setup_overhead_s: 15.0
+    teardown_overhead_s: 5.0
+    protocol_efficiency: 0.90
+
+  x_band_amc_v1:
+    model: "elevation_step_amc"
+    description: "按仰角分三档自适应速率，含 15s 建链与 5s 断链开销，协议效率 90%"
+    setup_overhead_s: 15.0
+    teardown_overhead_s: 5.0
+    protocol_efficiency: 0.90
+    steps:
+      - min_elev_deg: 10.0
+        rate_bps: 2000000
+      - min_elev_deg: 25.0
+        rate_bps: 5000000
+      - min_elev_deg: 45.0
+        rate_bps: 10000000
